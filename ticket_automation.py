@@ -123,6 +123,23 @@ def _clean_text(text):
     return _ODD_SPACES.sub(" ", _INVISIBLE.sub("", text or ""))
 
 
+# Where the quoted earlier mails start ("On ... wrote:", "--- Original Message ---", "From: ... Sent:").
+_QUOTE_START = re.compile(
+    r"(?im)^[ \t]*(?:on\b[^\n]{0,200}(?:\n[^\n]{0,120})?[ \t]*wrote:[ \t]*$"
+    r"|-{2,}[ \t]*(?:original message|forwarded message)[ \t]*-{2,}"
+    r"|from:[ \t].{0,200}\n[ \t]*sent:)"
+)
+
+
+def _strip_quoted(body):
+    """Only what the sender wrote: cut off the quoted earlier mails below and
+    drop lines starting with '>'. (The quoted system ticket often says things
+    like 'get this ready or replace the vehicle', which must not count.)"""
+    m = _QUOTE_START.search(body)
+    text = body[:m.start()] if m else body
+    return "\n".join(line for line in text.splitlines() if not line.lstrip().startswith(">"))
+
+
 def _extract_field(labels, text):
     """labels can be one label or a list of alternate labels to try, in
     order — email formats vary (e.g. 'Vehicle number' vs 'vehicle no')."""
@@ -175,7 +192,7 @@ def parse_ticket_email(body: str, subject: str = ""):
     """
     body = _clean_text(body)
     subject = _clean_text(subject)
-    body_lower_full = body.lower()
+    body_lower_full = _strip_quoted(body).lower()      # the sender's own words only, not the quoted history
     if "replace the vehicle" in body_lower_full or "replace this vehicle" in body_lower_full:
         # Vehicle-replacement requests aren't ticket closures — leave
         # unread, no reply, no action at all.
