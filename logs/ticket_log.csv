@@ -1,4 +1,8 @@
 date_ist,time_ist,vehicle_number,outcome,detail,ticket_type,mail_received_date,mail_received_time,closed_date,closed_time,replied_date,replied_time,mail_subject,mail_location,vendor_name,repaired_details,mail_status,platform_location,mail_id,timestamp_utc
+2026-12-09,19:20:58,KA 05 AP 6242,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-09,19:16:18,,,,,Re: UNDER APPROVAL Service Ticket – KA 05 AP 6242 (OSM),Rajajinagar,ASC Exponent Rajajinagar,LH/RH muf cup and tyre replaced; brake and wheel noise,Kindly add back the some roster,Vendor - Fyn Mobility Bangalore,1a25b0e4d3b6b4c0,2026-12-09T13:51:30+00:00
 2026-12-09,19:16:07,KA 05 AP 6424,vehicle_mismatch,,service,2026-12-09,19:12:24,,,2026-12-09,19:16:07,Re: UNDER APPROVAL Service Ticket – KA 05 AP 6242 (OSM),Rajajinagar,ASC Exponent Rajajinagar,,Kindly add back the some roster,,1a25b0acc0a52a9e,2026-12-09T13:46:07+00:00
 2026-12-09,19:06:05,TG 15 U 1240,closed,,service,2026-12-09,19:05:48,2026-12-09,19:06:16,2026-12-09,19:06:17,Re: UNDER APPROVAL Service Ticket – TG 15 U 1240 (TVS),"http://maps.google.com/maps?q=0,0",,False,,Vendor - Fyn Mobility Hyderabad,1a25b04a84ed45de,2026-12-09T13:36:17+00:00
 2026-12-09,19:01:44,KA 04 AD 4772,closed,,service,2026-12-09,19:01:24,2026-12-09,19:01:55,2026-12-09,19:01:56,Re: UNDER APPROVAL Service Ticket – KA 04 AD 4772 (Unknown OEM),ASC NXG,ASC NXG,"Front wheel hub and brake liner, wheel cylinder, front",Kindly add back the some roster,Vendor - Fyn Mobility Bangalore,1a25b00ad9b37ced,2026-12-09T13:31:56+00:00
