@@ -1,4 +1,12 @@
 date_ist,time_ist,vehicle_number,outcome,detail,ticket_type,mail_received_date,mail_received_time,closed_date,closed_time,replied_date,replied_time,mail_subject,mail_location,vendor_name,repaired_details,mail_status,platform_location,mail_id,timestamp_utc
+2026-12-10,19:35:54,TN 13 AF 6170,failed,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://ops.fynmobility.com/a0ce743445e30281/admin/"", waiting until ""load""
+",service,2026-12-10,19:32:55,,,,,Re: UNDER APPROVAL Service Ticket – TN 13 AF 6170 (OSM),Porur,Exponent,True,Close the service ticket and add this vehicle back to the roster.,Vendor - Fyn Mobility Chennai,1a26043d8c66b4f0,2026-12-10T14:06:55+00:00
+2026-12-10,19:35:54,KA 04 AD 0371,failed,"Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to ""https://ops.fynmobility.com/a0ce743445e30281/admin/"", waiting until ""load""
+",service,2026-12-10,19:32:58,,,,,Re: UNDER APPROVAL Service Ticket – KA 04 AD 0371 (Unknown OEM),On site,FYN Bangalore,48V Issue resolved,Add back to same roster,Vendor - Fyn Mobility Bangalore,1a26043f3da47a90,2026-12-10T14:06:24+00:00
 2026-12-10,18:55:57,KA 04 AD 4785,closed,,service,2026-12-10,18:51:09,2026-12-10,18:56:40,2026-12-10,18:56:40,Re: UNDER APPROVAL Service Ticket – KA 04 AD 4785 (Unknown OEM),HSR Warehouse,FYN Bangalore,Brake issue resolved,KIndly move this vehicle to RFD,Vendor - Fyn Mobility Bangalore,1a2601da84a2a99d,2026-12-10T13:26:40+00:00
 2026-12-10,18:55:57,KA 05 AP 5626,closed,,service,2026-12-10,18:52:53,2026-12-10,18:56:19,2026-12-10,18:56:19,Re: UNDER APPROVAL Service Ticket – KA 05 AP 5626 (OSM),MDV Warehouse,ASC@NXG,Fork issue brake issue chassis welding work done,KIndly move this vehicle to RFD,Vendor - Fyn Mobility Bangalore,1a2601f3fc43305b,2026-12-10T13:26:19+00:00
 2026-12-10,18:25:48,KA 03 AQ 0842,closed,,service,2026-12-10,18:21:34,2026-12-10,18:26:10,2026-12-10,18:26:10,Re: UNDER APPROVAL Service Ticket – KA 03 AQ 0842 (Atul),NXG Mobility,NXG Mobility,Vehicle issue solved at NXG Mobility,Close the service ticket and add back to same roster,Vendor - Fyn Mobility Bangalore,1a260026224f78be,2026-12-10T12:56:11+00:00
