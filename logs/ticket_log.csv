@@ -1,4 +1,40 @@
 date_ist,time_ist,vehicle_number,outcome,detail,ticket_type,mail_received_date,mail_received_time,closed_date,closed_time,replied_date,replied_time,mail_subject,mail_location,vendor_name,repaired_details,mail_status,platform_location,mail_id,timestamp_utc
+2026-12-14,16:10:58,TN 13 AF 6170,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,15:59:25,,,,,Re: UNDER APPROVAL Service Ticket – TN 13 AF 6170 (OSM),Porur,Fyn Chennai Service,Issue Resolved,Close the service ticket and add this vehicle back to the roster.,Vendor - Fyn Mobility Chennai,1a2741a268c198d1,2026-12-14T10:45:37+00:00
+2026-12-14,16:10:57,KA 04 AD 7782,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:01:18,,,,,Re: UNDER APPROVAL Service Ticket – KA 04 AD 7782 (Unknown OEM),SLM Altigreen,ASC@SLM Altigreen,Front caliper assembly front disc rotor gear oil and,Add back to same roster,Vendor - Fyn Mobility Bangalore,1a2741b90d88b9ab,2026-12-14T10:45:06+00:00
+2026-12-14,16:10:57,TN 07 DF 7942,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:03:52,,,,,Re: UNDER APPROVAL Service Ticket – TN 07 DF 7942 (Unknown OEM),Porur,Fyn Chennai Service,True,Close the service ticket and add this vehicle back to the roster.,Vendor - Fyn Mobility Chennai,1a2741de365ea1d9,2026-12-14T10:44:35+00:00
+2026-12-14,16:10:57,KA 03 AQ 0858,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:04:46,,,,,Re: UNDER APPROVAL Service Ticket – KA 03 AQ 0858 (Atul),NXG Mobility,NXG Mobility,Vehicle issue solved at NXG Mobility,Close the service ticket and add back to same roster,Vendor - Fyn Mobility Bangalore,1a2741e954d4cd96,2026-12-14T10:44:04+00:00
+2026-12-14,16:10:57,TN 07 DE 0807,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:05:17,,,,,Re: UNDER APPROVAL Service Ticket – TN 07 DE 0807 (Unknown OEM),Aavadi,Fyn Chennai Service,True,Close the service ticket and add this vehicle back to the roster.,Vendor - Fyn Mobility Chennai,1a2741f2e557e067,2026-12-14T10:43:33+00:00
+2026-12-14,16:10:57,TN 07 DK 0796,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:06:16,,,,,Re: UNDER APPROVAL Service Ticket – TN 07 DK 0796 (OSM),Porur,Fyn Chennai Service,True,Close the service ticket and add this vehicle back to the roster.,Vendor - Fyn Mobility Chennai,1a2742016b08f762,2026-12-14T10:43:02+00:00
+2026-12-14,16:10:57,KA 03 AQ 0858,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:06:43,,,,,Re: UNDER APPROVAL Service Ticket – KA 03 AQ 0858 (Atul),NXG Mobility,NXG Mobility,Vehicle issue solved at NXG Mobility,Close the service ticket and add back to same roster,Vendor - Fyn Mobility Bangalore,1a274205eecd1a2c,2026-12-14T10:42:31+00:00
+2026-12-14,16:10:57,KA 04 AD 6797,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:10:02,,,,,Re: UNDER APPROVAL Service Ticket – KA 04 AD 6797 (Unknown OEM),Mahadevpura,ASC Sparkle,Front Disc and Disc pads replaced,Kindly add back the some roster,Vendor - Fyn Mobility Bangalore,1a2742391be6ca8f,2026-12-14T10:42:00+00:00
+2026-12-14,16:10:57,KA 03 AQ 0376,failed,"Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role(""textbox"", name=""Username:"")
+",service,2026-12-14,16:10:13,,,,,Re: UNDER APPROVAL Service Ticket – KA 03 AQ 0376 (Atul),NXG Mobility,NXG Mobility,Vehicle issue solved at NXG Mobility,Close the service ticket and add back to same roster,Vendor - Fyn Mobility Bangalore,1a27423976ba9c77,2026-12-14T10:41:29+00:00
 2026-12-14,16:06:04,TN 13 AF 6170,failed,"Locator.fill: Timeout 30000ms exceeded.
 Call log:
   - waiting for get_by_role(""textbox"", name=""Username:"")
